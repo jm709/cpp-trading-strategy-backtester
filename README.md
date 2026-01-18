@@ -42,7 +42,7 @@ code/ProjectTemplate/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/jm709/cpp-trading-strategy-backtester.git>
 ```
 
 ### 2. Choose Your Build Method
